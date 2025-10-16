@@ -13,7 +13,7 @@ public class OpenApiConfig {
         return new OpenAPI()
                 .info(new Info()
                         .title("Library Management System API")
-                        .description("REST API cho hệ thống quản lý thư viện (Spring Boot + JWT)")
+                        .description("REST API cho hệ thống quản lý thư viện (Spring Boot + JWT + Swagger)")
                         .version("1.0.0"));
     }
 }
